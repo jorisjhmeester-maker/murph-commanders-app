@@ -1,0 +1,16 @@
+{
+  "name": "Commanders Feed",
+  "short_name": "Commanders",
+  "description": "Daily Washington Commanders news and rumours",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#0f0f0f",
+  "theme_color": "#5a1414",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
